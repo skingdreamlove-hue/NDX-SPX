@@ -1,5 +1,5 @@
 var MARKET_DATA = {
-  "current_vix": 20.979999542236328,
+  "current_vix": 20.59000015258789,
   "nasdaq100_drawdown": -11.96,
   "sp500_drawdown": -5.59,
   "sentiment_analysis": "极度恐慌",
@@ -15,7 +15,7 @@ var MARKET_DATA = {
   "sp500_deviation_200ma": 0.56,
   "nasdaq100_deviation_200ma": -1.92,
   "sentiment_result": "极度恐慌",
-  "vix_term_ratio": 1.0329886801532153,
+  "vix_term_ratio": 1.0137863463322605,
   "tnx_ma50_diff": 0.07,
   "is_rate_shock": false,
   "ndx_spx_ratio": 3.7282,
@@ -28,5 +28,5 @@ var MARKET_DATA = {
   "on_rrp_deviation": null,
   "sp500_breadth_200ma": null,
   "ndx_breadth_200ma": null,
-  "last_update": "2026-12-04 09:45:56"
+  "last_update": "2026-12-04 10:42:19"
 };
