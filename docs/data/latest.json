@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-12-04 22:04:44",
+  "_generated": "2026-12-05 02:57:11",
   "sentiment_result": "中性",
   "signal_strength": "★ 弱",
   "sentiment_conditions": [],
@@ -19,7 +19,7 @@
   "tnx_ma50_diff": -0.94,
   "rate_shock": false,
   "is_live": false,
-  "last_update": "2026-12-04 22:04:44",
+  "last_update": "2026-12-05 02:57:11",
   "sentiment": {
     "level": "中性",
     "strength": "★ 弱",
@@ -46,12 +46,6 @@
     "iwm_spy_ratio": 0.3788
   },
   "recent_signals": [
-    {
-      "date": "2026-11-21",
-      "emotion": "极度恐慌",
-      "position": "100%",
-      "action": "目标仓位 100% / 当前仓位 100% / 持有"
-    },
     {
       "date": "2026-11-24",
       "emotion": "极度恐慌",
@@ -105,6 +99,12 @@
       "emotion": "极度恐慌",
       "position": "100%",
       "action": "目标仓位 100% / 当前仓位 100% / 持有"
+    },
+    {
+      "date": "2026-12-05",
+      "emotion": "中性",
+      "position": "88%",
+      "action": "目标仓位 88% / 当前仓位 100% / 减仓"
     }
   ]
 }
