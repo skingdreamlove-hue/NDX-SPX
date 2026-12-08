@@ -9,7 +9,7 @@ var MARKET_DATA = {
   "target_position": 88,
   "daily_buy_amount": 300.0,
   "current_sp500": 7222.5400390625,
-  "current_nasdaq100": 26454.18359375,
+  "current_nasdaq100": 26454.1796875,
   "sp500_high": 7844.52001953125,
   "nasdaq100_high": 31361.369140625,
   "sp500_deviation_200ma": -1.99,
@@ -28,5 +28,5 @@ var MARKET_DATA = {
   "on_rrp_deviation": null,
   "sp500_breadth_200ma": null,
   "ndx_breadth_200ma": null,
-  "last_update": "2026-12-08 03:40:51"
+  "last_update": "2026-12-08 07:09:42"
 };
