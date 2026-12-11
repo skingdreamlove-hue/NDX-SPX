@@ -4780,5 +4780,29 @@
       "target_position": "88%",
       "action": "目标仓位 88% / 当前仓位 100% / 减仓"
     }
+  },
+  {
+    "date": "2026-12-11",
+    "market_data": {
+      "ndx": 25980.119140625,
+      "spx": 7046.56982421875,
+      "ndx_drawdown": -17.16,
+      "spx_drawdown": -10.17,
+      "ndx_deviation_ma200": -7.84,
+      "spx_deviation_ma200": -4.43,
+      "vix": 26.229999542236328,
+      "vix_term": 1.0154858544216705,
+      "vix_term_days": 0,
+      "rate_shock": false,
+      "ndx_spx_deviation": 3.6869,
+      "iwm_spy_deviation": 0.3755
+    },
+    "signal": {
+      "emotion": "极度恐慌",
+      "strength": "★★★ 中等",
+      "triggered_conditions": [],
+      "target_position": "100%",
+      "action": "目标仓位 100% / 当前仓位 100% / 持有"
+    }
   }
 ]
