@@ -1,25 +1,25 @@
 {
-  "_generated": "2026-12-12 11:15:45",
+  "_generated": "2026-12-15 11:33:53",
   "sentiment_result": "中性",
   "signal_strength": "★ 弱",
   "sentiment_conditions": [],
   "position_advice": "目标仓位 88% / 当前仓位 100% / 减仓",
   "target_position": 88,
   "daily_buy_amount": 300.0,
-  "current_vix": 23.25,
-  "vix_term_ratio": 0.9599504813850407,
-  "current_nasdaq100": 26312.849609375,
-  "current_sp500": 7066.169921875,
-  "nasdaq100_drawdown": -16.1,
-  "sp500_drawdown": -9.92,
-  "nasdaq100_dev_ma200": -6.69,
-  "sp500_dev_ma200": -4.18,
-  "ndx_spx_ratio": 3.7238,
-  "iwm_spy_ratio": 0.3733,
-  "tnx_ma50_diff": -3.13,
+  "current_vix": 24.1200008392334,
+  "vix_term_ratio": 0.9624900779432783,
+  "current_nasdaq100": 25951.630859375,
+  "current_sp500": 6984.580078125,
+  "nasdaq100_drawdown": -17.25,
+  "sp500_drawdown": -10.96,
+  "nasdaq100_dev_ma200": -7.98,
+  "sp500_dev_ma200": -5.29,
+  "ndx_spx_ratio": 3.7156,
+  "iwm_spy_ratio": 0.3741,
+  "tnx_ma50_diff": -3.44,
   "rate_shock": false,
   "is_live": false,
-  "last_update": "2026-12-12 11:15:45",
+  "last_update": "2026-12-15 11:33:53",
   "sentiment": {
     "level": "中性",
     "strength": "★ 弱",
@@ -31,27 +31,21 @@
     "daily_buy": 300.0
   },
   "indices": {
-    "nasdaq100": 26312.849609375,
-    "sp500": 7066.169921875,
-    "nasdaq100_drawdown": -16.1,
-    "sp500_drawdown": -9.92,
-    "nasdaq100_dev_ma200": -6.69,
-    "sp500_dev_ma200": -4.18
+    "nasdaq100": 25951.630859375,
+    "sp500": 6984.580078125,
+    "nasdaq100_drawdown": -17.25,
+    "sp500_drawdown": -10.96,
+    "nasdaq100_dev_ma200": -7.98,
+    "sp500_dev_ma200": -5.29
   },
   "indicators": {
-    "vix": 23.25,
-    "vix_term_ratio": 0.9599504813850407,
-    "tnx_ma50_diff": -3.13,
-    "ndx_spx_ratio": 3.7238,
-    "iwm_spy_ratio": 0.3733
+    "vix": 24.1200008392334,
+    "vix_term_ratio": 0.9624900779432783,
+    "tnx_ma50_diff": -3.44,
+    "ndx_spx_ratio": 3.7156,
+    "iwm_spy_ratio": 0.3741
   },
   "recent_signals": [
-    {
-      "date": "2026-12-01",
-      "emotion": "中性",
-      "position": "88%",
-      "action": "目标仓位 88% / 当前仓位 100% / 减仓"
-    },
     {
       "date": "2026-12-02",
       "emotion": "中性",
@@ -102,6 +96,12 @@
     },
     {
       "date": "2026-12-12",
+      "emotion": "中性",
+      "position": "88%",
+      "action": "目标仓位 88% / 当前仓位 100% / 减仓"
+    },
+    {
+      "date": "2026-12-15",
       "emotion": "中性",
       "position": "88%",
       "action": "目标仓位 88% / 当前仓位 100% / 减仓"
