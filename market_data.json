@@ -1,5 +1,5 @@
 {
-  "current_vix": 24.610000610351562,
+  "current_vix": 24.239999771118164,
   "nasdaq100_drawdown": -17.25,
   "sp500_drawdown": -10.96,
   "sentiment_analysis": "中性",
@@ -15,7 +15,7 @@
   "sp500_deviation_200ma": -5.29,
   "nasdaq100_deviation_200ma": -7.98,
   "sentiment_result": "中性",
-  "vix_term_ratio": 0.9820431418523218,
+  "vix_term_ratio": 0.967278543004814,
   "tnx_ma50_diff": -3.44,
   "is_rate_shock": false,
   "ndx_spx_ratio": 3.7156,
@@ -28,5 +28,5 @@
   "on_rrp_deviation": null,
   "sp500_breadth_200ma": null,
   "ndx_breadth_200ma": null,
-  "last_update": "2026-12-16 07:04:07"
+  "last_update": "2026-12-16 09:32:07"
 }
