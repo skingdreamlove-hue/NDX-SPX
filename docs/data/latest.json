@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-12-16 22:15:07",
+  "_generated": "2026-12-17 01:50:07",
   "sentiment_result": "中性",
   "signal_strength": "★ 弱",
   "sentiment_conditions": [],
@@ -15,11 +15,11 @@
   "nasdaq100_dev_ma200": -6.95,
   "sp500_dev_ma200": -5.44,
   "ndx_spx_ratio": 3.7643,
-  "iwm_spy_ratio": 0.3714,
+  "iwm_spy_ratio": 0.3726,
   "tnx_ma50_diff": -2.4,
   "rate_shock": false,
   "is_live": false,
-  "last_update": "2026-12-16 22:15:07",
+  "last_update": "2026-12-17 01:50:07",
   "sentiment": {
     "level": "中性",
     "strength": "★ 弱",
@@ -43,15 +43,9 @@
     "vix_term_ratio": 0.9698082511543117,
     "tnx_ma50_diff": -2.4,
     "ndx_spx_ratio": 3.7643,
-    "iwm_spy_ratio": 0.3714
+    "iwm_spy_ratio": 0.3726
   },
   "recent_signals": [
-    {
-      "date": "2026-12-03",
-      "emotion": "中性",
-      "position": "88%",
-      "action": "目标仓位 88% / 当前仓位 100% / 减仓"
-    },
     {
       "date": "2026-12-04",
       "emotion": "极度恐慌",
@@ -102,6 +96,12 @@
     },
     {
       "date": "2026-12-16",
+      "emotion": "中性",
+      "position": "88%",
+      "action": "目标仓位 88% / 当前仓位 100% / 减仓"
+    },
+    {
+      "date": "2026-12-17",
       "emotion": "中性",
       "position": "88%",
       "action": "目标仓位 88% / 当前仓位 100% / 减仓"

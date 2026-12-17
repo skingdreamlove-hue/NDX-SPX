@@ -19,7 +19,7 @@ var MARKET_DATA = {
   "tnx_ma50_diff": -2.4,
   "is_rate_shock": false,
   "ndx_spx_ratio": 3.7643,
-  "iwm_spy_ratio": 0.3714,
+  "iwm_spy_ratio": 0.3726,
   "is_aaii_valid": false,
   "credit_spread": null,
   "qqq_pcr": null,
@@ -28,5 +28,5 @@ var MARKET_DATA = {
   "on_rrp_deviation": null,
   "sp500_breadth_200ma": null,
   "ndx_breadth_200ma": null,
-  "last_update": "2026-12-16 22:15:07"
+  "last_update": "2026-12-17 01:50:07"
 };
