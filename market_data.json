@@ -19,7 +19,7 @@
   "tnx_ma50_diff": 0.81,
   "is_rate_shock": false,
   "ndx_spx_ratio": 3.7685,
-  "iwm_spy_ratio": 0.3621,
+  "iwm_spy_ratio": 0.3632,
   "is_aaii_valid": false,
   "credit_spread": null,
   "qqq_pcr": null,
@@ -28,5 +28,5 @@
   "on_rrp_deviation": null,
   "sp500_breadth_200ma": null,
   "ndx_breadth_200ma": null,
-  "last_update": "2026-12-24 20:04:19"
+  "last_update": "2026-12-25 01:29:00"
 }
