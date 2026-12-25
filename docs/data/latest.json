@@ -1,5 +1,5 @@
 {
-  "_generated": "2026-12-25 01:29:00",
+  "_generated": "2026-12-25 19:57:57",
   "sentiment_result": "中性",
   "signal_strength": "★ 弱",
   "sentiment_conditions": [],
@@ -8,18 +8,18 @@
   "daily_buy_amount": 300.0,
   "current_vix": 14.819999694824219,
   "vix_term_ratio": 0.792089814003426,
-  "current_nasdaq100": 28003.51171875,
+  "current_nasdaq100": 28003.509765625,
   "current_sp500": 7430.93017578125,
   "nasdaq100_drawdown": -10.71,
   "sp500_drawdown": -5.27,
   "nasdaq100_dev_ma200": -1.04,
   "sp500_dev_ma200": 0.54,
   "ndx_spx_ratio": 3.7685,
-  "iwm_spy_ratio": 0.3632,
+  "iwm_spy_ratio": 0.3621,
   "tnx_ma50_diff": 0.81,
   "rate_shock": false,
   "is_live": false,
-  "last_update": "2026-12-25 01:29:00",
+  "last_update": "2026-12-25 19:57:57",
   "sentiment": {
     "level": "中性",
     "strength": "★ 弱",
@@ -31,7 +31,7 @@
     "daily_buy": 300.0
   },
   "indices": {
-    "nasdaq100": 28003.51171875,
+    "nasdaq100": 28003.509765625,
     "sp500": 7430.93017578125,
     "nasdaq100_drawdown": -10.71,
     "sp500_drawdown": -5.27,
@@ -43,7 +43,7 @@
     "vix_term_ratio": 0.792089814003426,
     "tnx_ma50_diff": 0.81,
     "ndx_spx_ratio": 3.7685,
-    "iwm_spy_ratio": 0.3632
+    "iwm_spy_ratio": 0.3621
   },
   "recent_signals": [
     {

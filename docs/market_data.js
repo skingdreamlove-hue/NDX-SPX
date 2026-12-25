@@ -9,7 +9,7 @@ var MARKET_DATA = {
   "target_position": 88,
   "daily_buy_amount": 300.0,
   "current_sp500": 7430.93017578125,
-  "current_nasdaq100": 28003.51171875,
+  "current_nasdaq100": 28003.509765625,
   "sp500_high": 7844.52001953125,
   "nasdaq100_high": 31361.369140625,
   "sp500_deviation_200ma": 0.54,
@@ -19,7 +19,7 @@ var MARKET_DATA = {
   "tnx_ma50_diff": 0.81,
   "is_rate_shock": false,
   "ndx_spx_ratio": 3.7685,
-  "iwm_spy_ratio": 0.3632,
+  "iwm_spy_ratio": 0.3621,
   "is_aaii_valid": false,
   "credit_spread": null,
   "qqq_pcr": null,
@@ -28,5 +28,5 @@ var MARKET_DATA = {
   "on_rrp_deviation": null,
   "sp500_breadth_200ma": null,
   "ndx_breadth_200ma": null,
-  "last_update": "2026-12-25 01:29:00"
+  "last_update": "2026-12-25 19:57:57"
 };
