@@ -1,13 +1,13 @@
 {
-  "_generated": "2026-12-29 21:24:37",
+  "_generated": "2026-12-30 01:58:54",
   "sentiment_result": "中性",
   "signal_strength": "★ 弱",
   "sentiment_conditions": [],
   "position_advice": "目标仓位 88% / 当前仓位 100% / 减仓",
   "target_position": 88,
   "daily_buy_amount": 300.0,
-  "current_vix": 15.5,
-  "vix_term_ratio": 0.8410200620369531,
+  "current_vix": 15.550000190734863,
+  "vix_term_ratio": 0.8428184036702142,
   "current_nasdaq100": 27755.76953125,
   "current_sp500": 7393.39990234375,
   "nasdaq100_drawdown": -11.5,
@@ -15,11 +15,11 @@
   "nasdaq100_dev_ma200": -2.04,
   "sp500_dev_ma200": -0.07,
   "ndx_spx_ratio": 3.7541,
-  "iwm_spy_ratio": 0.3621,
+  "iwm_spy_ratio": 0.3618,
   "tnx_ma50_diff": 1.56,
   "rate_shock": false,
   "is_live": false,
-  "last_update": "2026-12-29 21:24:37",
+  "last_update": "2026-12-30 01:58:54",
   "sentiment": {
     "level": "中性",
     "strength": "★ 弱",
@@ -39,19 +39,13 @@
     "sp500_dev_ma200": -0.07
   },
   "indicators": {
-    "vix": 15.5,
-    "vix_term_ratio": 0.8410200620369531,
+    "vix": 15.550000190734863,
+    "vix_term_ratio": 0.8428184036702142,
     "tnx_ma50_diff": 1.56,
     "ndx_spx_ratio": 3.7541,
-    "iwm_spy_ratio": 0.3621
+    "iwm_spy_ratio": 0.3618
   },
   "recent_signals": [
-    {
-      "date": "2026-12-18",
-      "emotion": "中性",
-      "position": "88%",
-      "action": "目标仓位 88% / 当前仓位 100% / 减仓"
-    },
     {
       "date": "2026-12-19",
       "emotion": "中性",
@@ -102,6 +96,12 @@
     },
     {
       "date": "2026-12-29",
+      "emotion": "中性",
+      "position": "88%",
+      "action": "目标仓位 88% / 当前仓位 100% / 减仓"
+    },
+    {
+      "date": "2026-12-30",
       "emotion": "中性",
       "position": "88%",
       "action": "目标仓位 88% / 当前仓位 100% / 减仓"

@@ -1,5 +1,5 @@
 var MARKET_DATA = {
-  "current_vix": 15.5,
+  "current_vix": 15.550000190734863,
   "nasdaq100_drawdown": -11.5,
   "sp500_drawdown": -5.75,
   "sentiment_analysis": "中性",
@@ -15,11 +15,11 @@ var MARKET_DATA = {
   "sp500_deviation_200ma": -0.07,
   "nasdaq100_deviation_200ma": -2.04,
   "sentiment_result": "中性",
-  "vix_term_ratio": 0.8410200620369531,
+  "vix_term_ratio": 0.8428184036702142,
   "tnx_ma50_diff": 1.56,
   "is_rate_shock": false,
   "ndx_spx_ratio": 3.7541,
-  "iwm_spy_ratio": 0.3621,
+  "iwm_spy_ratio": 0.3618,
   "is_aaii_valid": false,
   "credit_spread": null,
   "qqq_pcr": null,
@@ -28,5 +28,5 @@ var MARKET_DATA = {
   "on_rrp_deviation": null,
   "sp500_breadth_200ma": null,
   "ndx_breadth_200ma": null,
-  "last_update": "2026-12-29 21:24:37"
+  "last_update": "2026-12-30 01:58:54"
 };
