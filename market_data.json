@@ -9,7 +9,7 @@
   "target_position": 88,
   "daily_buy_amount": 300.0,
   "current_sp500": 7265.60986328125,
-  "current_nasdaq100": 27264.361328125,
+  "current_nasdaq100": 27264.359375,
   "sp500_high": 7844.52001953125,
   "nasdaq100_high": 31361.369140625,
   "sp500_deviation_200ma": -1.88,
@@ -19,7 +19,7 @@
   "tnx_ma50_diff": 4.29,
   "is_rate_shock": false,
   "ndx_spx_ratio": 3.7525,
-  "iwm_spy_ratio": 0.3597,
+  "iwm_spy_ratio": 0.3593,
   "is_aaii_valid": false,
   "credit_spread": null,
   "qqq_pcr": null,
@@ -28,5 +28,5 @@
   "on_rrp_deviation": null,
   "sp500_breadth_200ma": null,
   "ndx_breadth_200ma": null,
-  "last_update": "2027-01-01 01:57:18"
+  "last_update": "2027-01-01 21:24:17"
 }
